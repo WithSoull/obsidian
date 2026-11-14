@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3220" height="1595" viewBox="0 0 3220 1595">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#8295ac"/></marker></defs>
+<rect width="3220" height="1595" fill="#101826"/>
+<text x="50" y="46" fill="#fff" font-family="Arial" font-size="28">Divine Inspiration — Verified Dependency Map</text>
+<text x="50" y="82" fill="#ffca72" font-family="Arial" font-size="19">SCHEMATIC ONLY • NOT THE GAME UI • FREE CONTENT • 15 NOV 2026</text>
+<text x="50" y="111" fill="#bfcde0" font-family="Arial" font-size="17">Numbers = recommended order • Green = high priority • Blue border = confirmed or logically implied unlock</text>
+<text x="50" y="138" fill="#bfcde0" font-family="Arial" font-size="17">Arrows = listed prerequisites • Count gates shown on nodes • Divine map omits update nodes with unverified edges</text>
+<path d="M 175,265 Q 305.0,315 435,265" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,265 Q 435.0,315 695,265" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,265 Q 825.0,315 955,265" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,265 Q 825.0,315 1215,265" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 305.0,600 435,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,265 C 695,335 435,410 435,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 435.0,600 695,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,265 C 695,335 695,410 695,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 565.0,600 955,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,265 C 435,335 955,410 955,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 695.0,600 1215,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,265 C 435,335 1215,410 1215,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1215,550 Q 1345.0,600 1475,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 955.0,600 1735,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,265 C 955,335 1735,410 1735,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 1085.0,600 1995,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,265 C 435,335 1995,410 1995,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 1215.0,600 2255,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,265 C 695,335 2255,410 2255,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 2255,550 Q 2385.0,600 2515,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,550 Q 1865.0,600 2775,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 305.0,885 435,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,550 C 955,620 435,695 435,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 435.0,885 695,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,550 C 955,620 695,695 695,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 565.0,885 955,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,265 C 955,335 955,695 955,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 695.0,885 1215,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1475,550 C 1475,620 1215,695 1215,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 825.0,885 1475,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1735,550 C 1735,620 1475,695 1475,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 955.0,885 1735,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1995,550 C 1995,620 1735,695 1735,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 1085.0,885 1995,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,550 C 955,620 1995,695 1995,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 1215.0,885 2255,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 2515,550 C 2515,620 2255,695 2255,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 1345.0,885 2515,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 2255,550 C 2255,620 2515,695 2515,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 1475.0,885 2775,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1995,550 C 1995,620 2775,695 2775,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 1605.0,885 3035,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1475,550 C 1475,620 3035,695 3035,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 305.0,1170 435,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,265 C 955,335 435,980 435,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 435.0,1170 695,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1995,835 C 1995,905 695,980 695,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 565.0,1170 955,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1215,835 C 1215,905 955,980 955,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 695.0,1170 1215,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,265 C 695,335 1215,980 1215,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 825.0,1170 1475,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 3035,835 C 3035,905 1475,980 1475,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 955.0,1170 1735,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1735,550 C 1735,620 1735,980 1735,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 1085.0,1170 1995,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 3035,835 C 3035,905 1995,980 1995,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 1215.0,1170 2255,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,835 C 955,905 2255,980 2255,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 1345.0,1170 2515,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 2255,835 C 2255,905 2515,980 2515,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 305.0,1455 435,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,550 C 435,620 435,1265 435,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 435.0,1455 695,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,550 C 695,620 695,1265 695,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 565.0,1455 955,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,835 C 695,905 955,1265 955,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 695.0,1455 1215,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 2255,835 C 2255,905 1215,1265 1215,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 825.0,1455 1475,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 2515,835 C 2515,905 1475,1265 1475,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 955.0,1455 1735,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1475,1120 C 1475,1190 1735,1265 1735,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 1085.0,1455 1995,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,1120 C 695,1190 1995,1265 1995,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 1215.0,1455 2255,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1995,1120 C 1995,1190 2255,1265 2255,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="70" y="190" width="220" height="76" rx="12" fill="#123c35" stroke="#6bb9ff" stroke-width="4"/>
+<text x="82" y="215" fill="white" font-family="Arial" font-size="17">1. Temple</text>
+<rect x="330" y="190" width="220" height="76" rx="12" fill="#123c35" stroke="#6bb9ff" stroke-width="4"/>
+<text x="342" y="215" fill="white" font-family="Arial" font-size="17">2. Sleeping Bags</text>
+<rect x="590" y="190" width="220" height="76" rx="12" fill="#123c35" stroke="#6bb9ff" stroke-width="4"/>
+<text x="602" y="215" fill="white" font-family="Arial" font-size="17">3. Farm Plot</text>
+<rect x="850" y="190" width="220" height="76" rx="12" fill="#123c35" stroke="#6bb9ff" stroke-width="4"/>
+<text x="862" y="215" fill="white" font-family="Arial" font-size="17">4. Farming Bundle</text>
+<rect x="1110" y="190" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1122" y="215" fill="white" font-family="Arial" font-size="17">9. Body Pit</text>
+<rect x="70" y="475" width="220" height="76" rx="12" fill="#123c35" stroke="#6bb9ff" stroke-width="4"/>
+<text x="82" y="500" fill="white" font-family="Arial" font-size="17">5. Cult II</text>
+<text x="76" y="575" fill="#ffca72" font-family="Arial" font-size="16">Requires 4 prior unlocks</text>
+<rect x="330" y="475" width="220" height="76" rx="12" fill="#123c35" stroke="#6bb9ff" stroke-width="4"/>
+<text x="342" y="500" fill="white" font-family="Arial" font-size="17">6. Lumberyard</text>
+<rect x="590" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#6bb9ff" stroke-width="4"/>
+<text x="602" y="500" fill="white" font-family="Arial" font-size="17">7. Stone Mine</text>
+<rect x="850" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="862" y="500" fill="white" font-family="Arial" font-size="17">8. Shelter</text>
+<rect x="1110" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1122" y="500" fill="white" font-family="Arial" font-size="17">10. Offering Statue</text>
+<rect x="1370" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1382" y="500" fill="white" font-family="Arial" font-size="17">15. Tabernacle</text>
+<rect x="1630" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1642" y="500" fill="white" font-family="Arial" font-size="17">17. Scarecrow</text>
+<rect x="1890" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1902" y="500" fill="white" font-family="Arial" font-size="17">19. Prison</text>
+<rect x="2150" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2162" y="500" fill="white" font-family="Arial" font-size="17">30. Missionary</text>
+<rect x="2410" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2422" y="500" fill="white" font-family="Arial" font-size="17">31. Demonic Summoning</text>
+<text x="2422" y="521" fill="white" font-family="Arial" font-size="17">Circle</text>
+<rect x="2670" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2682" y="500" fill="white" font-family="Arial" font-size="17">46. Basic Decorations</text>
+<rect x="70" y="760" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="785" fill="white" font-family="Arial" font-size="17">11. Refinery</text>
+<text x="76" y="860" fill="#ffca72" font-family="Arial" font-size="16">Requires 10 prior unlocks</text>
+<rect x="330" y="760" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="785" fill="white" font-family="Arial" font-size="17">12. Janitor Station</text>
+<rect x="590" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="785" fill="white" font-family="Arial" font-size="17">13. Outhouse</text>
+<rect x="850" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="862" y="785" fill="white" font-family="Arial" font-size="17">14. Fertiliser Silo</text>
+<rect x="1110" y="760" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="1122" y="785" fill="white" font-family="Arial" font-size="17">16. Cheaper Rituals</text>
+<rect x="1370" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1382" y="785" fill="white" font-family="Arial" font-size="17">18. Harvest Totem</text>
+<rect x="1630" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1642" y="785" fill="white" font-family="Arial" font-size="17">20. Confession Booth</text>
+<rect x="1890" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1902" y="785" fill="white" font-family="Arial" font-size="17">23. Healing Bay</text>
+<rect x="2150" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2162" y="785" fill="white" font-family="Arial" font-size="17">32. Demonic Summoning</text>
+<text x="2162" y="806" fill="white" font-family="Arial" font-size="17">Circle II</text>
+<rect x="2410" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2422" y="785" fill="white" font-family="Arial" font-size="17">34. Missionary II</text>
+<rect x="2670" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2682" y="785" fill="white" font-family="Arial" font-size="17">37. Propaganda</text>
+<text x="2682" y="806" fill="white" font-family="Arial" font-size="17">Speakers</text>
+<rect x="2930" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2942" y="785" fill="white" font-family="Arial" font-size="17">38. Shrine Flame</text>
+<text x="2942" y="806" fill="white" font-family="Arial" font-size="17">Bundle</text>
+<rect x="70" y="1045" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="1070" fill="white" font-family="Arial" font-size="17">21. Cult III</text>
+<text x="76" y="1145" fill="#ffca72" font-family="Arial" font-size="16">Requires 20 prior unlocks</text>
+<rect x="330" y="1045" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="1070" fill="white" font-family="Arial" font-size="17">22. Farmer Station II</text>
+<rect x="590" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="1070" fill="white" font-family="Arial" font-size="17">24. Grand Shelter</text>
+<rect x="850" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="862" y="1070" fill="white" font-family="Arial" font-size="17">25. Ritual Cool Downs</text>
+<rect x="1110" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1122" y="1070" fill="white" font-family="Arial" font-size="17">36. Refinery II</text>
+<rect x="1370" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1382" y="1070" fill="white" font-family="Arial" font-size="17">39. Shrine Flame II</text>
+<rect x="1630" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1642" y="1070" fill="white" font-family="Arial" font-size="17">41. Trap Scarecrow</text>
+<rect x="1890" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1902" y="1070" fill="white" font-family="Arial" font-size="17">43. Tabernacle II</text>
+<rect x="2150" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2162" y="1070" fill="white" font-family="Arial" font-size="17">45. Compost</text>
+<rect x="2410" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2422" y="1070" fill="white" font-family="Arial" font-size="17">47. Bone Decorations</text>
+<rect x="70" y="1330" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="1355" fill="white" font-family="Arial" font-size="17">26. Cult IV</text>
+<text x="76" y="1430" fill="#ffca72" font-family="Arial" font-size="16">Requires 25 prior unlocks</text>
+<rect x="330" y="1330" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="1355" fill="white" font-family="Arial" font-size="17">27. Lumberyard II</text>
+<rect x="590" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="1355" fill="white" font-family="Arial" font-size="17">28. Stone Mine II</text>
+<rect x="850" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="862" y="1355" fill="white" font-family="Arial" font-size="17">29. Outhouse II</text>
+<rect x="1110" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1122" y="1355" fill="white" font-family="Arial" font-size="17">33. Demonic Summoning</text>
+<text x="1122" y="1376" fill="white" font-family="Arial" font-size="17">Circle III</text>
+<rect x="1370" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1382" y="1355" fill="white" font-family="Arial" font-size="17">35. Missionary III</text>
+<rect x="1630" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1642" y="1355" fill="white" font-family="Arial" font-size="17">40. Shrine Flame III</text>
+<rect x="1890" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1902" y="1355" fill="white" font-family="Arial" font-size="17">42. Healing Bay II</text>
+<rect x="2150" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2162" y="1355" fill="white" font-family="Arial" font-size="17">44. Tabernacle III</text>
+</svg>

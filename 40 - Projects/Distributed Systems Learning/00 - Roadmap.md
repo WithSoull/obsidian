@@ -1,6 +1,8 @@
 # Distributed Systems Learning Plan
 
 > Рабочий проект: [[40 - Projects/Distributed Systems Learning/_MOC - Distributed Systems Learning|Distributed Systems Learning]]. Здесь хранится полная спецификация; фактическая работа и evidence фиксируются в заметках этапов.
+>
+> С 2026-10-31 порядок этапов задаёт [[40 - Projects/Foundation Learning/00 - Roadmap|Foundation Learning Roadmap]]. Содержание этапов и Definition of Done остаются здесь.
 
 ## Зачем нужен этот план
 

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="780">
+<rect width="750" height="780" fill="#101826"/>
+<text x="35" y="44" font-family="Arial" font-size="27" fill="white">Farm Module — 24 → 32 Farm Plots</text>
+<text x="35" y="79" font-family="Arial" font-size="17" fill="#bfcde0">Central Farmer Station 2×2 • Two surrounding tile layers</text>
+<rect x="80" y="120" width="80" height="80" rx="7" fill="#3c3b29"/>
+<text x="112" y="168" fill="white" font-family="Arial" font-size="24">+</text>
+<rect x="166" y="120" width="80" height="80" rx="7" fill="#3c3b29"/>
+<text x="198" y="168" fill="white" font-family="Arial" font-size="24">+</text>
+<rect x="252" y="120" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="284" y="168" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="338" y="120" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="370" y="168" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="424" y="120" width="80" height="80" rx="7" fill="#3c3b29"/>
+<text x="456" y="168" fill="white" font-family="Arial" font-size="24">+</text>
+<rect x="510" y="120" width="80" height="80" rx="7" fill="#3c3b29"/>
+<text x="542" y="168" fill="white" font-family="Arial" font-size="24">+</text>
+<rect x="80" y="206" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="112" y="254" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="166" y="206" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="198" y="254" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="252" y="206" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="284" y="254" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="338" y="206" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="370" y="254" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="424" y="206" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="456" y="254" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="510" y="206" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="542" y="254" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="80" y="292" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="112" y="340" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="166" y="292" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="198" y="340" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="252" y="292" width="80" height="80" rx="7" fill="#4c86ab"/>
+<text x="284" y="340" fill="white" font-family="Arial" font-size="24">FS</text>
+<rect x="338" y="292" width="80" height="80" rx="7" fill="#4c86ab"/>
+<text x="370" y="340" fill="white" font-family="Arial" font-size="24">FS</text>
+<rect x="424" y="292" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="456" y="340" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="510" y="292" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="542" y="340" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="80" y="378" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="112" y="426" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="166" y="378" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="198" y="426" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="252" y="378" width="80" height="80" rx="7" fill="#4c86ab"/>
+<text x="284" y="426" fill="white" font-family="Arial" font-size="24">FS</text>
+<rect x="338" y="378" width="80" height="80" rx="7" fill="#4c86ab"/>
+<text x="370" y="426" fill="white" font-family="Arial" font-size="24">FS</text>
+<rect x="424" y="378" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="456" y="426" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="510" y="378" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="542" y="426" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="80" y="464" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="112" y="512" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="166" y="464" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="198" y="512" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="252" y="464" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="284" y="512" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="338" y="464" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="370" y="512" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="424" y="464" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="456" y="512" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="510" y="464" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="542" y="512" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="80" y="550" width="80" height="80" rx="7" fill="#3c3b29"/>
+<text x="112" y="598" fill="white" font-family="Arial" font-size="24">+</text>
+<rect x="166" y="550" width="80" height="80" rx="7" fill="#3c3b29"/>
+<text x="198" y="598" fill="white" font-family="Arial" font-size="24">+</text>
+<rect x="252" y="550" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="284" y="598" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="338" y="550" width="80" height="80" rx="7" fill="#1b6952"/>
+<text x="370" y="598" fill="white" font-family="Arial" font-size="24">P</text>
+<rect x="424" y="550" width="80" height="80" rx="7" fill="#3c3b29"/>
+<text x="456" y="598" fill="white" font-family="Arial" font-size="24">+</text>
+<rect x="510" y="550" width="80" height="80" rx="7" fill="#3c3b29"/>
+<text x="542" y="598" fill="white" font-family="Arial" font-size="24">+</text>
+<text x="35" y="675" fill="#bfcde0" font-family="Arial" font-size="16">P = initial 24 Farm Plots • + = add only if needed</text>
+<text x="35" y="697" fill="#bfcde0" font-family="Arial" font-size="16">Seed Silo: outside the plot square, near the farmer</text>
+<text x="35" y="719" fill="#bfcde0" font-family="Arial" font-size="16">Fertiliser Silo / Scarecrow / Harvest Totem: outside first</text>
+<text x="35" y="741" fill="#bfcde0" font-family="Arial" font-size="16">Check the highlighted range before confirming placement</text>
+<text x="35" y="763" fill="#bfcde0" font-family="Arial" font-size="16">Layout is a planning schematic; crop output is not guaranteed</text>
+</svg>

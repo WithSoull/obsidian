@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3480" height="1880" viewBox="0 0 3480 1880">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#8295ac"/></marker></defs>
+<rect width="3480" height="1880" fill="#101826"/>
+<text x="50" y="46" fill="#fff" font-family="Arial" font-size="28">Sermon Upgrades — Verified Dependency Map</text>
+<text x="50" y="82" fill="#ffca72" font-family="Arial" font-size="19">SCHEMATIC ONLY • NOT THE GAME UI • FREE CONTENT • 15 NOV 2026</text>
+<text x="50" y="111" fill="#bfcde0" font-family="Arial" font-size="17">Numbers = recommended order • Green = high priority • Blue border = confirmed or logically implied unlock</text>
+<text x="50" y="138" fill="#bfcde0" font-family="Arial" font-size="17">Arrows = listed prerequisites • Count gates shown on nodes • Divine map omits update nodes with unverified edges</text>
+<path d="M 175,265 Q 305.0,315 435,265" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,265 Q 435.0,315 695,265" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 305.0,600 435,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,265 C 435,335 435,410 435,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 435.0,600 695,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 565.0,600 955,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,265 C 695,335 955,410 955,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,550 Q 695.0,600 1215,550" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,265 C 695,335 1215,410 1215,475" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 305.0,885 435,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 435.0,885 695,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,550 C 435,620 695,695 695,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,835 Q 565.0,885 955,835" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,550 C 955,620 955,695 955,760" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 305.0,1170 435,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 955,835 C 955,905 435,980 435,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 435.0,1170 695,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,835 C 695,905 695,980 695,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1120 Q 565.0,1170 955,1120" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,550 C 695,620 955,980 955,1045" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 305.0,1455 435,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,1120 C 435,1190 435,1265 435,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1405 Q 435.0,1455 695,1405" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 695,1120 C 695,1190 695,1265 695,1330" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 305.0,1740 435,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,1690 Q 565.0,1740 695,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 565.0,1740 955,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,835 C 435,905 955,1550 955,1615" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 695.0,1740 1215,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,1405 C 435,1475 1215,1550 1215,1615" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 825.0,1740 1475,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 955.0,1740 1735,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1475,1690 Q 1605.0,1740 1735,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 1085.0,1740 1995,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1475,1690 Q 1735.0,1740 1995,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 1215.0,1740 2255,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,835 C 435,905 2255,1550 2255,1615" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 1345.0,1740 2515,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,835 C 435,905 2515,1550 2515,1615" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 1475.0,1740 2775,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,835 C 435,905 2775,1550 2775,1615" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 1605.0,1740 3035,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,835 C 435,905 3035,1550 3035,1615" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 175,1690 Q 1735.0,1740 3295,1690" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435,835 C 435,905 3295,1550 3295,1615" fill="none" stroke="#66788e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="70" y="190" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="215" fill="white" font-family="Arial" font-size="17">1. Hearts of the</text>
+<text x="82" y="236" fill="white" font-family="Arial" font-size="17">Faithful</text>
+<rect x="330" y="190" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="215" fill="white" font-family="Arial" font-size="17">2. Curse of the Horde</text>
+<rect x="590" y="190" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="215" fill="white" font-family="Arial" font-size="17">5. Bane Weapons</text>
+<rect x="70" y="475" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="500" fill="white" font-family="Arial" font-size="17">3. Might of the Devout</text>
+<text x="82" y="521" fill="white" font-family="Arial" font-size="17">I</text>
+<text x="76" y="575" fill="#ffca72" font-family="Arial" font-size="16">Requires 2 prior unlocks</text>
+<rect x="330" y="475" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="500" fill="white" font-family="Arial" font-size="17">4. Curse of the</text>
+<text x="342" y="521" fill="white" font-family="Arial" font-size="17">Occultist</text>
+<rect x="590" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="500" fill="white" font-family="Arial" font-size="17">8. Fervour of the</text>
+<text x="602" y="521" fill="white" font-family="Arial" font-size="17">Righteous I</text>
+<rect x="850" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="862" y="500" fill="white" font-family="Arial" font-size="17">10. Vampiric Weapons</text>
+<rect x="1110" y="475" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1122" y="500" fill="white" font-family="Arial" font-size="17">23. Kudaai’s Blessing</text>
+<rect x="70" y="760" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="785" fill="white" font-family="Arial" font-size="17">6. Hearts of the</text>
+<text x="82" y="806" fill="white" font-family="Arial" font-size="17">Faithful II</text>
+<text x="76" y="860" fill="#ffca72" font-family="Arial" font-size="16">Requires 5 prior unlocks</text>
+<rect x="330" y="760" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="785" fill="white" font-family="Arial" font-size="17">7. Weapon Mastery</text>
+<rect x="590" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="785" fill="white" font-family="Arial" font-size="17">11. Curse of the</text>
+<text x="602" y="806" fill="white" font-family="Arial" font-size="17">Tundra</text>
+<rect x="850" y="760" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="862" y="785" fill="white" font-family="Arial" font-size="17">12. Necromantic</text>
+<text x="862" y="806" fill="white" font-family="Arial" font-size="17">Weapons</text>
+<rect x="70" y="1045" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="1070" fill="white" font-family="Arial" font-size="17">9. Might of the Devout</text>
+<text x="82" y="1091" fill="white" font-family="Arial" font-size="17">II</text>
+<text x="76" y="1145" fill="#ffca72" font-family="Arial" font-size="16">Requires 8 prior unlocks</text>
+<rect x="330" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="1070" fill="white" font-family="Arial" font-size="17">14. Zealous Weapons</text>
+<rect x="590" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="1070" fill="white" font-family="Arial" font-size="17">15. Curse of the</text>
+<text x="602" y="1091" fill="white" font-family="Arial" font-size="17">Necromancer</text>
+<rect x="850" y="1045" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="862" y="1070" fill="white" font-family="Arial" font-size="17">16. Fervour of the</text>
+<text x="862" y="1091" fill="white" font-family="Arial" font-size="17">Righteous II</text>
+<rect x="70" y="1330" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="1355" fill="white" font-family="Arial" font-size="17">13. Might of the</text>
+<text x="82" y="1376" fill="white" font-family="Arial" font-size="17">Devout III</text>
+<text x="76" y="1430" fill="#ffca72" font-family="Arial" font-size="16">Requires 12 prior unlocks</text>
+<rect x="330" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="1355" fill="white" font-family="Arial" font-size="17">21. Merciless Weapons</text>
+<rect x="590" y="1330" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="1355" fill="white" font-family="Arial" font-size="17">27. Curse of the</text>
+<text x="602" y="1376" fill="white" font-family="Arial" font-size="17">Beguiler</text>
+<rect x="70" y="1615" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="82" y="1640" fill="white" font-family="Arial" font-size="17">17. Might of the</text>
+<text x="82" y="1661" fill="white" font-family="Arial" font-size="17">Devout IV</text>
+<text x="76" y="1715" fill="#ffca72" font-family="Arial" font-size="16">Requires 16 prior unlocks</text>
+<rect x="330" y="1615" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="342" y="1640" fill="white" font-family="Arial" font-size="17">18. Might of the</text>
+<text x="342" y="1661" fill="white" font-family="Arial" font-size="17">Devout V</text>
+<rect x="590" y="1615" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="602" y="1640" fill="white" font-family="Arial" font-size="17">19. Might of the</text>
+<text x="602" y="1661" fill="white" font-family="Arial" font-size="17">Devout VI</text>
+<rect x="850" y="1615" width="220" height="76" rx="12" fill="#123c35" stroke="#72839a" stroke-width="1.5"/>
+<text x="862" y="1640" fill="white" font-family="Arial" font-size="17">20. Axe Mastery</text>
+<rect x="1110" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1122" y="1640" fill="white" font-family="Arial" font-size="17">22. Godly Weapons</text>
+<rect x="1370" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1382" y="1640" fill="white" font-family="Arial" font-size="17">24. Eyes of the Lost</text>
+<text x="1382" y="1661" fill="white" font-family="Arial" font-size="17">Relics</text>
+<rect x="1630" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1642" y="1640" fill="white" font-family="Arial" font-size="17">25. Blessings of the</text>
+<text x="1642" y="1661" fill="white" font-family="Arial" font-size="17">Relics</text>
+<rect x="1890" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="1902" y="1640" fill="white" font-family="Arial" font-size="17">26. Damnation of the</text>
+<text x="1902" y="1661" fill="white" font-family="Arial" font-size="17">Relics</text>
+<rect x="2150" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2162" y="1640" fill="white" font-family="Arial" font-size="17">28. Dagger Mastery</text>
+<rect x="2410" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2422" y="1640" fill="white" font-family="Arial" font-size="17">29. Blunderbuss</text>
+<text x="2422" y="1661" fill="white" font-family="Arial" font-size="17">Mastery</text>
+<rect x="2670" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2682" y="1640" fill="white" font-family="Arial" font-size="17">30. Sword Mastery</text>
+<rect x="2930" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="2942" y="1640" fill="white" font-family="Arial" font-size="17">31. Hammer Mastery</text>
+<rect x="3190" y="1615" width="220" height="76" rx="12" fill="#25334b" stroke="#72839a" stroke-width="1.5"/>
+<text x="3202" y="1640" fill="white" font-family="Arial" font-size="17">32. Gauntlet Master</text>
+</svg>
